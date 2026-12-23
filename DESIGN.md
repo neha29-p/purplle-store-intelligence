@@ -2,7 +2,7 @@
 
 ## Overview
 
-The Apex Retail Store Intelligence Platform is an AI-powered analytics system designed to convert raw CCTV footage and retail operational data into actionable business intelligence. The platform combines computer vision, event-driven processing, and REST APIs to provide insights into customer behavior, occupancy patterns, store performance, and operational anomalies.
+The Purplle Retail Store Intelligence Platform is an AI-powered analytics system designed to convert raw CCTV footage and retail operational data into actionable business intelligence. The platform combines computer vision, event-driven processing, and REST APIs to provide insights into customer behavior, occupancy patterns, store performance, and operational anomalies.
 
 The primary objective is to help retail operators understand how customers interact with the store environment, monitor occupancy levels, identify bottlenecks, and improve decision-making through data-driven analytics.
 
